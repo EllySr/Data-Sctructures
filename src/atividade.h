@@ -1,5 +1,6 @@
 #ifndef ATIVIDADE_H
 #define ATIVIDADE_H
+#include "lista.h"
 
 
 typedef struct Atividade{
@@ -7,9 +8,10 @@ typedef struct Atividade{
     char titulo[100];
     int capacidade;
     int qtdInscritos;
-    int qtdEspera; 
+    int qtdEspera;
+    Lista inscritos; 
 
-    /* É necessário implementar a lista de inscritos e a fila de espera */
+    /* É necessário implementar a fila de espera */
 } Atividade;
 
 Atividade *criarAtividade(const int codigo, const char* titulo, int capacidade);
