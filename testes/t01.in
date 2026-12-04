@@ -1,0 +1,20 @@
+LISTAR
+RELATORIO
+ARVORE
+BUSCAR 1
+
+CRIAR 10 5 Oficina_Python
+CRIAR 5 8 Oficina_C
+CRIAR 4 5 Oficina_De_ML
+CRIAR 6 8 Oficina_De_Logica
+CRIAR 15 5 Oficina_De_Jogos
+CRIAR 16 3 Oficina_De_RAG
+CRIAR 12 40 Palestra_Com_Jensen_Huang
+LISTAR
+RELATORIO
+ARVORE
+BUSCAR 12
+
+CRIAR 12 9 Atividade_Duplicada
+CRIAR 20 0 Capacidade_Invalida
+FIM
