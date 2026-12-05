@@ -8,6 +8,7 @@ Atividade* criarAtividade(const int codigo, const char* titulo, int capacidade) 
     if (novaAtividade == NULL) {
         return NULL;
     }
+
     novaAtividade->codigo = codigo;
     novaAtividade->capacidade = capacidade;
     novaAtividade->qtdInscritos = 0;
@@ -17,6 +18,13 @@ Atividade* criarAtividade(const int codigo, const char* titulo, int capacidade) 
     novaAtividade->titulo[sizeof(novaAtividade->titulo) - 1] = '\0';
 
     inicializarLista(&novaAtividade->inscritos);
+
+    novaAtividade->espera = criarFila();
+    if (novaAtividade->espera == NULL) {
+        liberarLista(&novaAtividade->inscritos);
+        free(novaAtividade);
+        return NULL;
+    }
 
     return novaAtividade;
 }
@@ -28,6 +36,9 @@ void destruirAtividade(Atividade* atividade) {
 
     // Libera os estudantes da lista de inscritos
     liberarLista(&atividade->inscritos);
+
+    // Libera a fila de espera
+    destruirFila(atividade->espera);
 
     // Libera a memória da atividade
     free(atividade);

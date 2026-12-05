@@ -102,8 +102,12 @@ void imprimirHistorico(const Historico* historico) {
 }
 
 void liberarHistorico(Historico* historico) {
+    if (historico == NULL) {
+        return;
+    }
+
     // Ponteiro para percorrer o histórico
-    const NoHistorico* atual = historico->inicio;
+    NoHistorico* atual = historico->inicio;
 
     // Ponteiro para guardar o próximo evento
     NoHistorico* proximo;
@@ -124,5 +128,5 @@ void liberarHistorico(Historico* historico) {
 
     // Reinicia a sequência
     historico->proximaSequencia = 1;
-
+    
 }
