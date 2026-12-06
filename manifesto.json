@@ -1,0 +1,24 @@
+{
+  "versao": "UECE-ED-2026.2-EVENTOS-V2",
+  "equipe": "EQ_Matheus_Coelho",
+  "integrantes": [
+    {
+      "nome": "Matheus Coelho Batista",
+      "matricula": "1728095",
+      "participacao_percentual": 33
+    },
+    {
+      "nome": "Nome",
+      "matricula": "0000000",
+      "participacao_percentual": 33
+    },
+    {
+      "nome": "Nome",
+      "matricula": "00000",
+      "participacao_percentual": 34
+    }
+  ],
+  "linguagem": "C11",
+  "compilar": "make",
+  "executar": "./bin/eventos"
+}
